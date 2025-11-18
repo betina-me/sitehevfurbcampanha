@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>HEV FURB — Hospital Escola de Medicina Veterinária</title>
+<meta name="description" content="HEV FURB — vacinação, castração e orientações para cuidar do seu pet. Agende vacinas e castrações.">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#f7fbff;
+    --white:#ffffff;
+    --blue:#0b6fa9;
+    --aqua:#3dd2c7;
+    --muted:#6b7280;
+    --card: rgba(255,255,255,0.9);
+    --glass: rgba(255,255,255,0.6);
+    --shadow: 0 10px 30px rgba(11,111,169,0.12);
+    font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+
+    
+  *{box-sizing:border-box}
+  html,body{height:100%; margin:0; background:linear-gradient(180deg,var(--bg),#eef7fa); color:#042433}
+  a{color:var(--blue); text-decoration:none}
+  .container{max-width:1100px; margin:28px auto; padding:20px}
+
+  /* header / hero */
+  header{display:flex; align-items:center; gap:18px; justify-content:space-between}
+  .brand{display:flex; gap:14px; align-items:center}
+  .logo{
+    width:62px; height:62px; border-radius:12px; background:linear-gradient(135deg,var(--blue),var(--aqua));
+    display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:20px;box-shadow:var(--shadow)
+  }
+  .brand h1{margin:0;font-size:20px}
+  .brand p{margin:0;color:var(--muted);font-size:13px}
+
+  /* CTA banner */
+  .promo{
+    margin-top:18px; border-radius:12px; padding:14px; background:linear-gradient(90deg,var(--aqua),#8deee1);
+    color:#022; display:flex; justify-content:space-between; align-items:center; gap:12px; box-shadow:var(--shadow)
+  }
+  .promo strong{font-size:16px}
+  .promo button{background:var(--blue); color:#fff; border:none; padding:10px 14px;border-radius:10px; cursor:pointer; font-weight:600}
+
+  /* video hero */
+  .hero{
+    margin-top:20px; display:grid; grid-template-columns: 1fr 420px; gap:18px; align-items:start;
+  }
+  @media (max-width:900px){ .hero{grid-template-columns:1fr; } }
+  .video-wrap{background:var(--card); border-radius:12px; padding:12px; box-shadow:var(--shadow); position:relative; overflow:hidden}
+  .video-placeholder{width:100%; height:320px; border-radius:8px; background:#000; display:flex; align-items:center; justify-content:center; color:#fff; font-weight:600}
+  .video-overlay-btn{position:absolute; left:50%; transform:translateX(-50%); bottom:24px}
+  .video-overlay-btn button{background:rgba(255,255,255,0.95); border:none; padding:10px 14px; border-radius:999px; cursor:pointer; font-weight:700; color:var(--blue)}
+
+  /* right column - quick actions */
+  .card{background:var(--white); border-radius:12px; padding:16px; box-shadow:var(--shadow)}
+  .card h3{margin:0 0 8px 0}
+  .service-list{display:flex; flex-direction:column; gap:8px}
+  .service{display:flex; gap:10px; align-items:center; padding:10px; border-radius:10px; background:linear-gradient(180deg,#fff,#f6fbfb); border:1px solid rgba(8,60,80,0.03)}
+  .service img{width:52px; height:52px; object-fit:cover; border-radius:8px}
+  .service .desc{font-size:14px}
+
+  /* schedule form */
+  form{display:flex; flex-direction:column; gap:10px}
+  label{font-size:13px;color:var(--muted)}
+  input, select, textarea{padding:10px;border-radius:8px;border:1px solid #dbe9ee;background:#fff;font-size:14px}
+  button.primary{background:var(--blue); color:#fff; border:none; padding:12px 14px; border-radius:10px; cursor:pointer; font-weight:700}
+
+  /* gallery / benefits */
+  .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:18px}
+  @media (max-width:900px){ .grid3{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:520px){ .grid3{grid-template-columns:1fr} }
+
+  .benefit{border-radius:12px; overflow:hidden; height:160px; position:relative; background:#000; color:#fff}
+  .benefit img{width:100%; height:100%; object-fit:cover; filter:brightness(.75)}
+  .benefit .tag{position:absolute; left:12px; bottom:12px; background:rgba(0,0,0,0.45); padding:8px 10px; border-radius:8px; font-weight:700}
+
+  /* faq / contact */
+  .two-col{display:grid; grid-template-columns:1fr 320px; gap:18px; margin-top:20px}
+  @media (max-width:900px){ .two-col{grid-template-columns:1fr} }
+
+  .faq-item{background:linear-gradient(180deg,#fff,#f6fbfb); padding:12px; border-radius:10px; margin-bottom:8px}
+  footer{margin-top:28px; text-align:center; color:var(--muted); font-size:13px; padding-bottom:30px}
+
+  /* small helpers */
+  .muted{color:var(--muted); font-size:13px}
+  .pill{display:inline-block; padding:6px 10px; background:#eef7f6; border-radius:999px; color:var(--blue); font-weight:700}
+  .center{text-align:center}
+</style>
+</head>
+ <div>
+   
+
+ </div>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">HEV</div>
+        <div>
+          <h1>HEV FURB</h1>
+          <p>Hospital Escola de Medicina Veterinária — Campanha de Vacinação & Castração</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#services" class="muted">Serviços</a> &nbsp; • &nbsp;
+        <a href="#agende" class="muted">Agende</a> &nbsp; • &nbsp;
+        <a href="#faq" class="muted">Dúvidas</a>
+      </nav>
+    </header>
+
+    <div class="promo" role="region" aria-label="promo">
+      <div>
+        <strong>Vacina seu animal e ganhe <span class="pill">Mini Kit Conforto</span></strong>
+        <div class="muted">Campanha de conscientização HEV FURB
+
+        </div>
+      </div>
+      <div>
+        <button onclick="document.getElementById('agende').scrollIntoView({behavior:'smooth'})">Agendar agora</button>
+      </div>
+    </div>
+
+    <section class="hero" aria-label="hero">
+      <!-- video area -->
+      <div class="video-wrap" aria-hidden="false">
+        <div id="videoArea" class="video-placeholder" role="button" tabindex="0" aria-label="Abrir vídeo">
+          <!-- placeholder cover - replace with real video source -->
+          <video id="heroVideo" style="width:100%;height:100%;display:none;border-radius:8px;" controls playsinline>
+            <source src="" type="video/mp4">
+            Seu navegador não suporta vídeo.
+          </video>
+
+          <div id="posterContent" style="text-align:center; padding:10px">
+            <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="HEV FURB" style="max-width:100%; height:240px; object-fit:cover; border-radius:6px; box-shadow:0 6px 18px rgba(2,6,23,0.12)">
+            <div style="margin-top:10px; font-weight:700; color:var(--blue)">HEV FURB — Cuide bem do seu pet</div>
+            <div style="margin-top:8px; color:var(--muted)">Toque para assistir vídeo institucional</div>
+          </div>
+        </div>
+
+        <div class="video-overlay-btn">
+          <button onclick="openHeroVideo()">▶ Assistir</button>
+        </div>
+      </div>
+
+      <!-- right column -->
+      <aside>
+        <div class="card" aria-label="Serviços rápidos">
+          <h3>Serviços em Destaque</h3>
+          <div class="service-list">
+            <div class="service">
+              <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="vacina">
+              <div class="desc"><strong>Vacinação</strong><div class="muted">Proteja seu pet com orientação veterinária</div></div>
+            </div>
+
+            <div class="service">
+              <img src="https://images.unsplash.com/photo-1507149833265-60c372daea22?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="castracao">
+              <div class="desc"><strong>Castração</strong><div class="muted">Procedimentos seguros e humanizados</div></div>
+            </div>
+
+            <div class="service">
+              <img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="consulta">
+              <div class="desc"><strong>Consultas</strong><div class="muted">Tirar dúvidas e orientar tratamento</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3>Contato Rápido</h3>
+          <div class="muted">Telefone: (47) (47) 3239-6400</div>
+          <div class="muted">E-mail: hev@furb.edu.br</div>
+          <div style="margin-top:10px">
+            <button class="primary" onclick="document.getElementById('agende').scrollIntoView({behavior:'smooth'})">Agendar Vacina</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- services gallery -->
+    <section id="services">
+      <h2 style="margin-top:20px">Como podemos ajudar</h2>
+      <div class="grid3" role="list">
+        <div class="benefit">
+          <img src="https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="cachorro">
+          <div class="tag">Vacina & Prevenção</div>
+        </div>
+        <div class="benefit">
+          <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="gato">
+          <div class="tag">Castracão Humanizada</div>
+        </div>
+        <div class="benefit">
+          <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="consulta">
+          <div class="tag">Orientação e Cuidados</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- schedule / booking -->
+    <section id="agende" style="margin-top:24px">
+      <h2>Agende uma Vacina ou Castração</h2>
+      <div class="two-col">
+        <div class="card">
+          <form id="bookingForm" onsubmit="return handleBooking(event)">
+            <label>Seu nome</label>
+            <input type="text" id="name" placeholder="Ex: Maria Silva" required>
+
+            <label>E-mail</label>
+            <input type="email" id="email" placeholder="seu@email.com" required>
+
+            <label>Telefone</label>
+            <input type="text" id="phone" placeholder="(xx) xxxxx-xxxx" required>
+
+            <label>Serviço</label>
+            <select id="service">
+              <option value="vacina">Vacinação</option>
+              <option value="castracao">Castracão</option>
+              <option value="consulta">Consulta</option>
+            </select>
+
+            <label>Animal</label>
+            <select id="petType">
+              <option value="cao">Cachorro</option>
+              <option value="gato">Gato</option>
+              <option value="outro">Outro</option>
+            </select>
+
+            <label>Data desejada</label>
+            <input type="date" id="date">
+
+            <label>Observações</label>
+            <textarea id="notes" rows="3" placeholder="Informações sobre alergias, porte do animal, etc."></textarea>
+
+            <div style="display:flex; gap:8px; margin-top:10px">
+              <button class="primary" type="submit">Solicitar Agendamento</button>
+              <button type="button" onclick="saveDraft()" style="background:#eef7fb;border-radius:8px;padding:10px;border:1px solid #d7eef0">Salvar rascunho</button>
+            </div>
+            <div id="formMsg" style="margin-top:10px" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <aside class="card">
+          <h3>Localização</h3>
+          <div class="muted">FURB - Câmpus 5 (Hospital Universitário e Policlínica Universitária) </div>
+          <div style="margin-top:10px">
+            <!-- placeholder map - replace with real embed -->
+            <iframe title="mapa" src="https://www.google.com/maps?q=blumenau&output=embed" style="width:100%;height:180px;border:0;border-radius:8px"></iframe>
+          </div>
+          <div style="margin-top:10px">
+            <strong>Horário</strong>
+            <div class="muted">Seg–Sex 8:00–18:00</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- faq -->
+    <section id="faq">
+      <h2 style="margin-top:22px">Dúvidas Frequentes</h2>
+      <div style="display:flex; gap:14px; margin-top:10px; flex-direction:column">
+        <div class="faq-item">
+          <strong>Quanto custa vacinar?</strong>
+          <div class="muted">Temos campanhas com preços sociais — entre em contato para valores atualizados.</div>
+        </div>
+
+        <div class="faq-item">
+          <strong>Como funciona a castração?</strong>
+          <div class="muted">Realizamos procedimentos com anestesia e acompanhamento pós-op. Você recebe instruções antes da chegada.</div>
+        </div>
+
+        <div class="faq-item">
+          <strong>Preciso levar documentos?</strong>
+          <div class="muted">Traga documento com foto e cartão do SUS (se disponível) para fins de registro.</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      HEV FURB • Hospital Escola de Medicina Veterinária — FURB • <span class="muted">© 2025</span>
+    </footer>
+  </div>
+
+<script>
+/* ---------- Video open handler ---------- */
+function openHeroVideo(){
+  const heroVideo = document.getElementById('heroVideo');
+  const poster = document.getElementById('posterContent');
+  // replace src with your hosted video url before calling openHeroVideo()
+  if(!heroVideo.src || heroVideo.src.trim()===""){
+    // provide guidance: replace the source in HTML or set here:
+    heroVideo.src = ""; // <-- cole aqui a URL do vídeo (mp4)
+  }
+  poster && (poster.style.display='none');
+  heroVideo.style.display = 'block';
+  heroVideo.play().catch(()=>{ /* autoplay may be blocked until user interacts - but user clicked the button */ });
+}
+
+/* ---------- Booking handler (client-side) ---------- */
+function handleBooking(e){
+  e.preventDefault();
+  const data = {
+    name: document.getElementById('name').value.trim(),
+    email: document.getElementById('email').value.trim(),
+    phone: document.getElementById('phone').value.trim(),
+    service: document.getElementById('service').value,
+    petType: document.getElementById('petType').value,
+    date: document.getElementById('date').value,
+    notes: document.getElementById('notes').value.trim()
+  };
+
+  // basic validation
+  if(!data.name || !data.email || !data.phone){
+    showMsg('Preencha os campos obrigatórios (nome, email, telefone).', 'red');
+    return false;
+  }
+
+  // create mailto as fallback
+  const subject = encodeURIComponent(`Agendamento HEV FURB: ${data.service} - ${data.name}`);
+  const body = encodeURIComponent(
+    `Nome: ${data.name}\nEmail: ${data.email}\nTelefone: ${data.phone}\nServiço: ${data.service}\nAnimal: ${data.petType}\nData preferida: ${data.date || 'N/A'}\nObservações: ${data.notes}`
+  );
+  const mailto = `mailto:hev@furb.edu.br?subject=${subject}&body=${body}`;
+
+  // show confirmation locally and open email client
+  showMsg('Pedido registrado! Abrindo seu e-mail para confirmar o envio...', '#0b6fa9');
+  setTimeout(()=> window.location.href = mailto, 900);
+
+  // optionally save draft to localStorage
+  localStorage.setItem('hev_last_booking', JSON.stringify(data));
+  return false;
+}
+
+function saveDraft(){
+  const data = {
+    name: document.getElementById('name').value.trim(),
+    email: document.getElementById('email').value.trim(),
+    phone: document.getElementById('phone').value.trim(),
+    service: document.getElementById('service').value,
+    petType: document.getElementById('petType').value,
+    date: document.getElementById('date').value,
+    notes: document.getElementById('notes').value.trim()
+  };
+  localStorage.setItem('hev_booking_draft', JSON.stringify(data));
+  showMsg('Rascunho salvo localmente.', '#0b6fa9');
+}
+
+function showMsg(msg,color){ const el = document.getElementById('formMsg'); el.textContent = msg; el.style.color = color || '#333' }
+
+/* load draft if present */
+(function loadDraft(){
+  const d = localStorage.getItem('hev_booking_draft');
+  if(!d) return;
+  try{
+    const obj = JSON.parse(d);
+    document.getElementById('name').value = obj.name || '';
+    document.getElementById('email').value = obj.email || '';
+    document.getElementById('phone').value = obj.phone || '';
+    document.getElementById('service').value = obj.service || 'vacina';
+    document.getElementById('petType').value = obj.petType || 'cao';
+    document.getElementById('date').value = obj.date || '';
+    document.getElementById('notes').value = obj.notes || '';
+    showMsg('Rascunho carregado automaticamente. Revise antes de enviar.', '#0b6fa9');
+  }catch(e){}
+})();
+
+/* accessibility: allow opening video with Enter key on poster */
+document.getElementById('videoArea').addEventListener('keydown', function(ev){
+  if(ev.key === 'Enter' || ev.key === ' ') openHeroVideo();
+});
+</script>
+</body>
+</html>
